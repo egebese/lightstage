@@ -1,7 +1,18 @@
 {
   "name": "lightstage",
-  "private": true,
   "version": "0.1.0",
+  "description": "Relight any photo in your browser: a light rig on fal, rendered by Nano Banana 3.",
+  "license": "MIT",
+  "author": "Ege Beşe",
+  "homepage": "https://egebese.github.io/lightstage/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/egebese/lightstage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/egebese/lightstage/issues"
+  },
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
